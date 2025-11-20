@@ -1,0 +1,25 @@
+[ {
+  "id" : 1,
+  "nombre" : "Mesa",
+  "seccion" : "Inmuebles",
+  "precioCompra" : 20000,
+  "precioVenta" : 30000
+}, {
+  "id" : 2,
+  "nombre" : "Televisor ",
+  "seccion" : "Electrodomésticos",
+  "precioCompra" : 1250000,
+  "precioVenta" : 1400000
+}, {
+  "id" : 3,
+  "nombre" : "Licuadora",
+  "seccion" : "Electrodoméstico",
+  "precioCompra" : 15000,
+  "precioVenta" : 50000
+}, {
+  "id" : 4,
+  "nombre" : "Escritorio",
+  "seccion" : "Inmuebles",
+  "precioCompra" : 400000,
+  "precioVenta" : 520000
+} ]
